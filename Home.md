@@ -1,5 +1,7 @@
 # What is class-OpenGL
 
+Welcome to the class-OpenGL wiki. Please choose your topic from the sidebar on the right.
+
 class-OpenGL is simple class to create OpenGL-based C++ codes
 
 ## Compile a code that uses class-OpenGL
