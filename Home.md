@@ -5,7 +5,7 @@ Welcome to the class-OpenGL wiki. Please choose your topic from the sidebar on t
 class-OpenGL is simple class to create OpenGL-based C++ codes
 
 * [Home](https://github.com/fgonzcat/class-OpenGL/wiki/)
-* [Compiling]()
+* [Compiling](https://github.com/fgonzcat/class-OpenGL/wiki/Compile)
 
 ## Compile a code that uses class-OpenGL
 ```
