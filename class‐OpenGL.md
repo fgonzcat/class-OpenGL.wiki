@@ -10,4 +10,6 @@ Felipe Gonzalez                                                          Berkele
 ***
 
 ## Compile on MacOS using
-`g++ -Wall -o example class-OpenGL.cc  -framework OpenGL -framework GLUT -Wno-deprecated`
+```
+g++ -Wall -o example class-OpenGL.cc  -framework OpenGL -framework GLUT -Wno-deprecated
+```
