@@ -4,6 +4,9 @@ Welcome to the class-OpenGL wiki. Please choose your topic from the sidebar on t
 
 class-OpenGL is simple class to create OpenGL-based C++ codes
 
+* [Home](https://github.com/fgonzcat/class-OpenGL/wiki/)
+* [Compiling]()
+
 ## Compile a code that uses class-OpenGL
 ```
 g++ empty-window.cc class-OpenGL.cc -o empty-window -framework OpenGL -framework GLUT -Wno-deprecated -DGL_SILENCE_DEPRECATION -lpng  -std=c++11
